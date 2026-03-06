@@ -1,0 +1,22 @@
+{
+    "schema_version": "1.0",
+    "repo_id": "co-zoo-fund-least-squares",
+    "group": "foundations",
+    "category": "least-squares",
+    "label": "Least Squares",
+    "color_accent": "#79c0ff",
+    "items": [{
+        "id": "least-squares",
+        "name": "Quadratic Objectives & Least Squares",
+        "short_description": "The simplest convex objective is a quadratic bowl. Least squares is the canonical convex fitting problem with closed-form solution.",
+        "group": "foundations",
+        "category": "least-squares",
+        "tags": ["quadratic", "least-squares", "gradient-descent", "contours"],
+        "year_introduced": 1805,
+        "key_paper": "Legendre (1805) / Gauss (1809)",
+        "complexity": "beginner",
+        "color_accent": "#79c0ff",
+        "use_cases": ["Linear regression", "Normal equations", "Gradient descent"],
+        "related_items": ["regularization", "quadratic-prog"]
+    }]
+}
